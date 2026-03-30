@@ -63,17 +63,6 @@ python src/transformer_model.py
 # Compare all models
 python src/evaluate.py
 
-# Start API
-uvicorn api.app:app --reload
-```
-
-### API Usage
-```bash
-curl -X POST http://localhost:8000/predict \
-  -H "Content-Type: application/json" \
-  -d '{"text": "This movie was absolutely fantastic!", "model": "logistic_regression"}'
-```
-
 ---
 
 ## 🛠️ Tech Stack
@@ -82,7 +71,6 @@ curl -X POST http://localhost:8000/predict \
 - **scikit-learn** — classical ML models
 - **NLTK / regex** — text preprocessing
 - **HuggingFace Transformers** — DistilBERT
-- **FastAPI** — API deployment
 - **matplotlib** — visualizations
 
 ---
